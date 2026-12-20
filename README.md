@@ -70,7 +70,7 @@ Master 1 – Software Engineering (2026–2027)
 
 The ESP32 hardware simulation (potentiometer/moisture sensor and pump control via MQTT) is available here:
 
-- **Live Wokwi Project:** [SmartPlant Wokwi Simulation]([YOUR_WOKWI_LINK](https://wokwi.com/projects/480693448795361281))
+- **Live Wokwi Project:**https://wokwi.com/projects/480693448795361281
 - **MQTT Broker:** `tcp://broker.hivemq.com:1883`
 - **Topics:** `smartplant/moisture` (sensor input) and `smartplant/action` (`WATER_ON` command)
 
@@ -86,4 +86,4 @@ The ESP32 hardware simulation (potentiometer/moisture sensor and pump control vi
 2. Open the project as a **Maven** project in IntelliJ IDEA, Eclipse, or NetBeans (JDK 11+ recommended).
 3. Load Maven dependencies (Eclipse Paho MQTT client from `pom.xml`).
 4. Run `smartplant.Main`.
-5. *(Optional)* Open and start the [Wokwi ESP32 simulation]([YOUR_WOKWI_LINK](https://wokwi.com/projects/480693448795361281)) connected to `broker.hivemq.com:1883` using topics `smartplant/moisture` and `smartplant/action`.
+5. *(Optional)* Open and start the [Wokwi ESP32 simulation](https://wokwi.com/projects/480693448795361281) connected to `broker.hivemq.com:1883` using topics `smartplant/moisture` and `smartplant/action`.
